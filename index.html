@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Talaba Formasi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    form {
+      background-color: #fff;
+      padding: 25px 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      width: 300px;
+    }
+
+    form h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="date"] {
+      width: 100%;
+      padding: 8px;
+      box-sizing: border-box;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .radio-group {
+      margin-top: 10px;
+    }
+
+    .radio-group label {
+      font-weight: normal;
+      margin-right: 10px;
+    }
+
+    input[type="submit"] {
+      margin-top: 15px;
+      width: 100%;
+      background-color: #4CAF50;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+
+  <form action="#" method="post">
+    <h2>Talaba Ma'lumotlari</h2>
+
+    <label for="ism">Ism:</label>
+    <input type="text" id="ism" name="ism" required>
+
+    <label for="familya">Familya:</label>
+    <input type="text" id="familya" name="familya" required>
+
+    <label for="tugilgan">Tug‘ilgan sana:</label>
+    <input type="date" id="tugilgan" name="tugilgan" required>
+
+    <label for="manzil">Manzil:</label>
+    <input type="text" id="manzil" name="manzil" required>
+
+    <label>Jinsi:</label>
+    <div class="radio-group">
+      <input type="radio" id="erkak" name="jinsi" value="Erkak" required>
+      <label for="erkak">Erkak</label>
+      <input type="radio" id="ayol" name="jinsi" value="Ayol">
+      <label for="ayol">Ayol</label>
+    </div>
+
+    <input type="submit" value="Yuborish">
+  </form>
+
+</body>
+</html>
